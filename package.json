@@ -1,0 +1,36 @@
+{
+  "name": "meteora-wallet-analyzer",
+  "version": "3.0.0",
+  "description": "Reverse-engineer Meteora DLMM trading bot logic via on-chain analysis",
+  "main": "dist/index.js",
+  "bin": {
+    "meteora-analyze": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "analyze": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.4",
+    "axios": "^1.7.9",
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.12.0",
+    "commander": "^12.1.0",
+    "dayjs": "^1.11.13",
+    "marked": "^9.1.6",
+    "p-limit": "^3.1.0",
+    "p-retry": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/marked": "^6.0.0",
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
